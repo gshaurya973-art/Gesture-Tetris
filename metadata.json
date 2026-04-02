@@ -1,0 +1,5 @@
+{
+  "name": "Retro Tetris",
+  "description": "A classic Tetris game with a retro hardware aesthetic.",
+  "requestFramePermissions": ["camera"]
+}
